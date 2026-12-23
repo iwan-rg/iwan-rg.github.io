@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer">
+<title>&#8203;</title><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap"></head>
+<body><script>(async () => {
+  const say = () => { document.body.innerHTML = '<div style="font:18px/1.8 sans-serif;text-align:center;margin:20vh 16px"><p>تعذّر فتح الصفحة. انسخ الرابط كاملًا كما وصلك.</p><p dir="ltr" lang="en">This page could not be opened. Please copy the full link exactly as you received it.</p></div>' };
+  try {
+    const k = new URLSearchParams(location.search).get("k"), raw = Uint8Array.from(atob(k.replace(/-/g, "+").replace(/_/g, "/")), x => x.charCodeAt(0));
+    const b = await (await fetch("d.bin", { cache: "no-cache" })).arrayBuffer(), key = await crypto.subtle.importKey("raw", raw, "AES-GCM", false, ["decrypt"]);
+    const z = await crypto.subtle.decrypt({ name: "AES-GCM", iv: b.slice(0, 12) }, key, b.slice(12));
+    const p = JSON.parse(await new Response(new Blob([z]).stream().pipeThrough(new DecompressionStream("gzip"))).text());
+    const add = (t, x) => { const e = document.createElement(t); e.textContent = x; document.head.append(e) };
+    add("style", p.css); document.body.innerHTML = p.body; p.js.forEach(x => add("script", x));
+  } catch (e) { console.error(e); say() }
+})()</script></body></html>
