@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T09:58:26+00:00",
+  "updated": "2026-12-24T10:22:24+00:00",
   "count": 31,
   "source": "OpenAlex",
   "highlight_author": "Al-Khalifa",
@@ -476,7 +476,7 @@
       "title": "A Low-Cost Gaze-Based Arabic Augmentative and Alternative Communication System for People with Severe Speech and Motor Impairments",
       "year": 2020,
       "date": "2020-09-25",
-      "venue": "Lecture notes in computer science",
+      "venue": "Lecture Notes in Computer Science",
       "type": "other",
       "cites": 3,
       "doi": "10.1007/978-3-030-60149-2_22",
