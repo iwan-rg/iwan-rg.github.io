@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T10:30:59+00:00",
+  "updated": "2026-12-26T09:57:46+00:00",
   "count": 31,
   "source": "OpenAlex",
   "highlight_author": "Al-Khalifa",
@@ -719,8 +719,8 @@
       "cites": 11,
       "doi": "10.1145/2463728.2463776",
       "url": "https://doi.org/10.1145/2463728.2463776",
-      "oa": false,
-      "oa_url": null,
+      "oa": true,
+      "oa_url": "https://dl.acm.org/doi/pdf/10.1145/2463728.2463776",
       "authors": [
         "Hend Suliman Al-Khalifa",
         "Muna Al‐Razgan",
