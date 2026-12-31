@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T10:44:12+00:00",
+  "updated": "2026-12-31T10:54:03+00:00",
   "count": 31,
   "source": "OpenAlex",
   "highlight_author": "Al-Khalifa",
@@ -11,7 +11,7 @@
       "date": "2026-01-01",
       "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
       "type": "other",
-      "cites": 17,
+      "cites": 18,
       "doi": "10.18653/v1/2026.acl-long.1527",
       "url": "https://doi.org/10.18653/v1/2026.acl-long.1527",
       "oa": true,
