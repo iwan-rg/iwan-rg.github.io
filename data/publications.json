@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T11:02:56+00:00",
+  "updated": "2027-01-02T10:22:03+00:00",
   "count": 31,
   "source": "OpenAlex",
   "highlight_author": "Al-Khalifa",
@@ -441,7 +441,7 @@
       "date": "2023-03-27",
       "venue": "Applied Sciences",
       "type": "journal",
-      "cites": 42,
+      "cites": 43,
       "doi": "10.3390/app13074225",
       "url": "https://doi.org/10.3390/app13074225",
       "oa": true,
